@@ -1,0 +1,136 @@
+Design Summary : All Constraints Met.
+
+Setup Summary(Slow Corner):
+****************************************************************************************************
+                                                                          TNS Failing      TNS Total
+ Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ ad_da_hdmi_top|clk_27M ad_da_hdmi_top|clk_27M     986.977       0.000              0           1105
+ pll_adda|u_pll_adda/u_gpll/CLKOUT1
+                        pll_adda|u_pll_adda/u_gpll/CLKOUT1
+                                                   948.580       0.000              0          21572
+ pll_adda|u_pll_adda/u_gpll/CLKOUT0
+                        pll_adda|u_pll_adda/u_gpll/CLKOUT0
+                                                   498.974       0.000              0             41
+ pll|hdmi_color/u_pll/u_gpll/CLKOUT1
+                        pll|hdmi_color/u_pll/u_gpll/CLKOUT1
+                                                   996.238       0.000              0            556
+ pll|hdmi_color/u_pll/u_gpll/CLKOUT0
+                        pll|hdmi_color/u_pll/u_gpll/CLKOUT0
+                                                   995.186       0.000              0            342
+====================================================================================================
+
+Hold Summary(Slow Corner):
+****************************************************************************************************
+                                                                          THS Failing      THS Total
+ Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ ad_da_hdmi_top|clk_27M ad_da_hdmi_top|clk_27M       0.261       0.000              0           1105
+ pll_adda|u_pll_adda/u_gpll/CLKOUT1
+                        pll_adda|u_pll_adda/u_gpll/CLKOUT1
+                                                     0.333       0.000              0          21572
+ pll_adda|u_pll_adda/u_gpll/CLKOUT0
+                        pll_adda|u_pll_adda/u_gpll/CLKOUT0
+                                                     0.396       0.000              0             41
+ pll|hdmi_color/u_pll/u_gpll/CLKOUT1
+                        pll|hdmi_color/u_pll/u_gpll/CLKOUT1
+                                                     0.216       0.000              0            556
+ pll|hdmi_color/u_pll/u_gpll/CLKOUT0
+                        pll|hdmi_color/u_pll/u_gpll/CLKOUT0
+                                                     0.350       0.000              0            342
+====================================================================================================
+
+Recovery Summary(Slow Corner):
+****************************************************************************************************
+                                                                          TNS Failing      TNS Total
+ Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ pll|hdmi_color/u_pll/u_gpll/CLKOUT1
+                        pll|hdmi_color/u_pll/u_gpll/CLKOUT1
+                                                   997.936       0.000              0              1
+====================================================================================================
+
+Removal Summary(Slow Corner):
+****************************************************************************************************
+                                                                          THS Failing      THS Total
+ Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ pll|hdmi_color/u_pll/u_gpll/CLKOUT1
+                        pll|hdmi_color/u_pll/u_gpll/CLKOUT1
+                                                     0.611       0.000              0              1
+====================================================================================================
+
+Minimum Pulse Width Summary(Slow Corner):
+****************************************************************************************************
+                                                                         WPWS Failing     WPWS Total
+ Clock                                            WPWS(ns)    TPWS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+
+Setup Summary(Fast Corner):
+****************************************************************************************************
+                                                                          TNS Failing      TNS Total
+ Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ ad_da_hdmi_top|clk_27M ad_da_hdmi_top|clk_27M     992.175       0.000              0           1105
+ pll_adda|u_pll_adda/u_gpll/CLKOUT1
+                        pll_adda|u_pll_adda/u_gpll/CLKOUT1
+                                                   968.278       0.000              0          21572
+ pll_adda|u_pll_adda/u_gpll/CLKOUT0
+                        pll_adda|u_pll_adda/u_gpll/CLKOUT0
+                                                   499.321       0.000              0             41
+ pll|hdmi_color/u_pll/u_gpll/CLKOUT1
+                        pll|hdmi_color/u_pll/u_gpll/CLKOUT1
+                                                   997.727       0.000              0            556
+ pll|hdmi_color/u_pll/u_gpll/CLKOUT0
+                        pll|hdmi_color/u_pll/u_gpll/CLKOUT0
+                                                   996.998       0.000              0            342
+====================================================================================================
+
+Hold Summary(Fast Corner):
+****************************************************************************************************
+                                                                          THS Failing      THS Total
+ Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ ad_da_hdmi_top|clk_27M ad_da_hdmi_top|clk_27M       0.173       0.000              0           1105
+ pll_adda|u_pll_adda/u_gpll/CLKOUT1
+                        pll_adda|u_pll_adda/u_gpll/CLKOUT1
+                                                     0.230       0.000              0          21572
+ pll_adda|u_pll_adda/u_gpll/CLKOUT0
+                        pll_adda|u_pll_adda/u_gpll/CLKOUT0
+                                                     0.253       0.000              0             41
+ pll|hdmi_color/u_pll/u_gpll/CLKOUT1
+                        pll|hdmi_color/u_pll/u_gpll/CLKOUT1
+                                                     0.156       0.000              0            556
+ pll|hdmi_color/u_pll/u_gpll/CLKOUT0
+                        pll|hdmi_color/u_pll/u_gpll/CLKOUT0
+                                                     0.251       0.000              0            342
+====================================================================================================
+
+Recovery Summary(Fast Corner):
+****************************************************************************************************
+                                                                          TNS Failing      TNS Total
+ Launch Clock           Capture Clock              WNS(ns)     TNS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ pll|hdmi_color/u_pll/u_gpll/CLKOUT1
+                        pll|hdmi_color/u_pll/u_gpll/CLKOUT1
+                                                   998.725       0.000              0              1
+====================================================================================================
+
+Removal Summary(Fast Corner):
+****************************************************************************************************
+                                                                          THS Failing      THS Total
+ Launch Clock           Capture Clock              WHS(ns)     THS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+ pll|hdmi_color/u_pll/u_gpll/CLKOUT1
+                        pll|hdmi_color/u_pll/u_gpll/CLKOUT1
+                                                     0.431       0.000              0              1
+====================================================================================================
+
+Minimum Pulse Width Summary(Fast Corner):
+****************************************************************************************************
+                                                                         WPWS Failing     WPWS Total
+ Clock                                            WPWS(ns)    TPWS(ns)      Endpoints      Endpoints
+----------------------------------------------------------------------------------------------------
+====================================================================================================
+
